@@ -1,0 +1,32 @@
+{
+ "repo": "6600-geospatial-lab-apis-for-agents-by-agentpopulation",
+ "title": "Geospatial Lab (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6695,
+ "unique_urls": 6695,
+ "services": 1,
+ "formats": {
+  "json": 6695
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 6695
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `Geospatial Lab (ArcGIS Online)` (https://services4.arcgis.com/Owa3iGIt9ooJFTsi); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Geospatial_Lab_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6695
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
